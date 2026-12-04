@@ -15,9 +15,10 @@ fn main() {
     pairs.sort_by_key(|&(_, count)| count);
     let mut product: u64 = 1;
 
-    //for (n, count) in pairs.iter().rev().take(3) {  // most common
+    // most common:
+    //   for (n, count) in pairs.iter().rev().take(3) {
+    // least common:
     for (n, count) in pairs.iter().take(3) {
-        // least common
         println!("number: {n}, count: {count}");
         product *= *n as u64;
     }
